@@ -1,0 +1,90 @@
+body {
+  font-family: sans-serif;
+  background: #f5f7fb;
+}
+
+/* NAVBAR */
+.navbar-user {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  gap: 10px;
+}
+
+.navbar-user input {
+  flex: 1;
+  padding: 10px;
+}
+
+.navbar-user button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+}
+
+/* LAYOUT */
+.main-layout {
+  display: flex;
+  padding: 20px;
+}
+
+.sidebar-user {
+  width: 220px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  background: linear-gradient(to right, #e8f0ff, #f5f7fb);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.hero img {
+  width: 300px;
+}
+
+/* CATEGORY */
+.category-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cat-card {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* PRODUCTS */
+.product-section {
+  margin-top: 20px;
+}
+
+.product-grid {
+  display: flex;
+  gap: 15px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+}
+
+.price {
+  color: #2d6cdf;
+  font-weight: bold;
+}
